@@ -1,0 +1,39 @@
+# depslib dependency file v1.0
+1671303110 source:c:\users\kriem\documents\gisi\segundo\estructuras de datos\proyectos\practica terminal\main.cpp
+	<iostream>
+	"Aeropuerto.h"
+	<ctime>
+	<string>
+	<cctype>
+	<vector>
+
+1671304336 source:c:\users\kriem\documents\gisi\segundo\estructuras de datos\proyectos\practica terminal\src\aeropuerto.cpp
+	"Aeropuerto.h"
+	<iostream>
+	<algorithm>
+	<iomanip>
+	<string>
+	<cstdlib>
+	<ctime>
+	<random>
+	<array>
+	<vector>
+
+1671302634 c:\users\kriem\documents\gisi\segundo\estructuras de datos\proyectos\practica terminal\include\aeropuerto.h
+	<iostream>
+
+1671307936 source:c:\users\kriem\documents\gisi\2\estructuras_de_datos\practica 2\entrega_final\practica_terminal\practica_terminal\src\aeropuerto.cpp
+	"Aeropuerto.h"
+	<iostream>
+	<algorithm>
+	<iomanip>
+	<string>
+	<cstdlib>
+	<ctime>
+	<random>
+	<array>
+	<vector>
+
+1671306234 c:\users\kriem\documents\gisi\2\estructuras_de_datos\practica 2\entrega_final\practica_terminal\practica_terminal\include\aeropuerto.h
+	<iostream>
+
